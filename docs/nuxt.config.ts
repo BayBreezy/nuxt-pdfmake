@@ -1,4 +1,5 @@
 import NuxtPDFMake from "../src/module";
+import { pwaManifestTransform } from "./pwa-manifest-transform";
 
 const url = process.env.NUXT_SITE_URL || "https://nuxt-pdfmake.behonbaker.com";
 const name = process.env.NUXT_SITE_NAME || "Nuxt PDFMake";
@@ -24,6 +25,7 @@ export default defineNuxtConfig({
     // pdfmake plus the embedded docs fonts produce a ~2.1 MiB chunk; @vite-pwa/nuxt v2
     // fails the build on precache entries above the 2 MiB default instead of skipping them
     maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
+    generateSW: { manifestTransforms: [pwaManifestTransform] },
     manifest: {
       name,
       short_name: name,
