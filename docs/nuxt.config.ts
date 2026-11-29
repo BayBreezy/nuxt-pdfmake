@@ -20,7 +20,10 @@ export default defineNuxtConfig({
   },
   pwa: {
     client: { installPrompt: false },
-    includeAssets: ["favicon.ico", "robots.txt"],
+    includeAssets: ["favicon.ico"],
+    // pdfmake plus the embedded docs fonts produce a ~2.1 MiB chunk; @vite-pwa/nuxt v2
+    // fails the build on precache entries above the 2 MiB default instead of skipping them
+    maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
     manifest: {
       name,
       short_name: name,
