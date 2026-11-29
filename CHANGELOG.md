@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.1.4
+
+[compare changes](https://github.com/BayBreezy/nuxt-pdfmake/compare/v0.1.3...v0.1.4)
+
+### 🩹 Fixes
+
+- Update netlify script to generate docs instead of building ([bf379cf](https://github.com/BayBreezy/nuxt-pdfmake/commit/bf379cf))
+- **docs:** Give each prerendered page its own service worker precache URL ([60af0b1](https://github.com/BayBreezy/nuxt-pdfmake/commit/60af0b1))
+
+### 🏡 Chore
+
+- **docs:** Update dependencies ([488e880](https://github.com/BayBreezy/nuxt-pdfmake/commit/488e880))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.3
 
 [compare changes](https://github.com/BayBreezy/nuxt-pdfmake/compare/v0.1.2...v0.1.3)
