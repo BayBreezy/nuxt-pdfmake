@@ -58,30 +58,30 @@
     "test:watch": "vitest watch"
   },
   "dependencies": {
-    "@nuxt/devtools-kit": "^4.0.0-beta.7",
-    "@nuxt/kit": "^4.6.2",
-    "@types/pdfmake": "^0.3.3",
+    "@nuxt/devtools-kit": "^4.2.2",
+    "@nuxt/kit": "^4.7.0",
+    "@types/pdfmake": "^0.3.5",
     "defu": "^6.1.7",
     "google-font-metadata": "^6.0.8",
-    "pdfmake": "^0.3.12"
+    "pdfmake": "^0.3.15"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@nuxt/fonts": "^1.0.1",
-    "@nuxt/module-builder": "^1.0.3",
-    "@nuxt/schema": "^4.6.2",
-    "@nuxt/test-utils": "^4.3.4",
-    "@types/node": "^26.6.5",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@nuxt/fonts": "^1.2.1",
+    "@nuxt/module-builder": "^1.0.4",
+    "@nuxt/schema": "^4.7.0",
+    "@nuxt/test-utils": "^4.4.0",
+    "@types/node": "^26.6.11",
     "changelogen": "^0.6.2",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "nuxt": "^4.6.2",
-    "oxfmt": "^0.74.0",
-    "oxlint": "^1.89.0",
+    "lint-staged": "^17.6.3",
+    "nuxt": "^4.7.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5",
-    "vue-tsc": "^3.3.13"
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.3.14"
   },
   "peerDependencies": {
     "@nuxt/fonts": ">=1.0.0"
