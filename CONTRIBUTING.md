@@ -49,4 +49,4 @@ Releases are cut locally from `main` with Changelogen:
 bun run release
 ```
 
-This lints, checks formatting, runs the tests, builds the module, then runs `changelogen --release` (bumps the version, updates `CHANGELOG.md`, commits and tags), `npm publish` and `git push --follow-tags`.
+This lints, checks formatting, runs the tests, builds the module, then runs `changelogen --release` (bumps the version, updates `CHANGELOG.md`, commits and tags) and `git push --follow-tags`. The pushed tag starts `.github/workflows/publish.yml`, which publishes to npm.

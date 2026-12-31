@@ -73,7 +73,7 @@ bun run dev:build      # build the docs site only (SSR build, not what Netlify d
 bun run dev:preview    # generate the static docs (what Netlify deploys) and serve them locally
 bun run netlify        # full Netlify build: install, stub build, module build, static docs generate
 bun run clean          # delete node_modules/.nuxt/lockfiles, then reinstall
-bun run release        # lint + fmt:check + test + build, then changelogen --release + npm publish + git push --follow-tags
+bun run release        # lint + fmt:check + test + build, then changelogen --release + git push --follow-tags (the tag publishes to npm)
 ```
 
 ## Deployment

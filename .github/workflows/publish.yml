@@ -1,0 +1,44 @@
+name: Publish
+
+# Publishes to npm when a version tag is pushed (`bun run release` creates and pushes it).
+# Uses npm trusted publishing, so there is no npm token to manage.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    name: Publish to npm
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # trusted publishing and provenance
+    env:
+      HUSKY: 0
+    steps:
+      - uses: actions/checkout@v7
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.5
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - name: Check the tag matches package.json
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match package.json version $version" >&2
+            exit 1
+          fi
+      - run: bun install --frozen-lockfile
+      - run: bunx nuxt-module-build build --stub && bunx nuxt-module-build prepare
+      - run: bun run lint
+      - run: bun run fmt:check
+      - run: bun run test
+      - run: bun run prepack
+      - run: npm publish --access public
