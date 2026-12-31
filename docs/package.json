@@ -23,17 +23,17 @@
     "@baybreezy/docd": "latest",
     "@faker-js/faker": "^10.6.0",
     "@vite-pwa/nuxt": "^2.0.5",
-    "nuxt": "^4.7.0",
-    "vue": "^3.5.46",
-    "vue-router": "5.5.3"
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "5.7.7"
   },
   "devDependencies": {
-    "node-gyp": "^13.1.0"
+    "node-gyp": "^13.2.0"
   },
   "overrides": {
     "mdast-util-to-markdown": "2.1.2"
   },
-  "packageManager": "bun@1.4.3",
+  "packageManager": "bun@1.4.5",
   "trustedDependencies": [
     "@morev/vue-transitions",
     "@parcel/watcher",
