@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.1.5
+
+[compare changes](https://github.com/BayBreezy/nuxt-pdfmake/compare/v0.1.4...v0.1.5)
+
+### 🏡 Chore
+
+- **docs:** Update dependencies ([f29fee1](https://github.com/BayBreezy/nuxt-pdfmake/commit/f29fee1))
+
+### 🤖 CI
+
+- Publish from tags with trusted publishing and fix Dependabot for Bun ([c57951a](https://github.com/BayBreezy/nuxt-pdfmake/commit/c57951a))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.4
 
 [compare changes](https://github.com/BayBreezy/nuxt-pdfmake/compare/v0.1.3...v0.1.4)
